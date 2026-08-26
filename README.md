@@ -11,14 +11,14 @@
 ## ⚡ Quick Links
 
 - [🚀 Launch Custom Gem Directly](https://gemini.google.com/gem/1ByfQCxxalDICJz6kNELXgm9gvx7C3FQs?usp=sharing)
-- [📺 Live YouTube Shorts Demo](https://github.com/thetimemachinetech/Mixed-Reality-POV-Mascot-Engine-Gem)
+- [📺 Live YouTube Shorts Demo](https://youtube.com/shorts/Ptl6eO2yYx0?feature=share)
 - [🎓 Full Masterclass Tutorial](https://youtu.be/WtYyuoWFRXs)
 
 ---
 
 ## 📖 Project Overview
 
-The **Mixed-Reality POV Mascot Engine** is a specialized, 100% policy-safe prompt generator built for Google Gemini. It automates the generation of production-ready, hyper-realistic mixed-reality video prompts featuring playful 3D CGI mascots interacting in real-world first-person environments.
+The **Mixed-Reality POV Mascot Engine** is a specialized, 100% policy-safe prompt generator built for Google Gemini. It automates the generation of production-ready, hyper-realistic mixed-reality video prompts featuring playful 3D CGI mascots interacting seamlessly in real-world first-person environments.
 
 ### Key Highlights
 - **High-RPM Monetization:** Optimized for high-retention Tier-1 shorts and reels ($6.50 – $9.20 RPM).
@@ -32,7 +32,7 @@ The **Mixed-Reality POV Mascot Engine** is a specialized, 100% policy-safe promp
 ## 🎬 Live Demo & Video Preview
 
 See the mixed-reality prompt architecture in action:
-- **Demo Video:** [Watch Sample Short](https://github.com/thetimemachinetech/Mixed-Reality-POV-Mascot-Engine-Gem)
+- **Demo Video:** [Watch Sample Short](https://youtube.com/shorts/Ptl6eO2yYx0?feature=share)
 
 ---
 
@@ -40,7 +40,6 @@ See the mixed-reality prompt architecture in action:
 
 The complete system prompt configuration is maintained in the root directory:
 
-.
 ├── gem.md
 ├── LICENSE
 └── README.md
